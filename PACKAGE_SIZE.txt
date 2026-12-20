@@ -1,0 +1,1 @@
+See final/PACKAGE_SIZE.txt for the current film and player. The 50 MB limit applies to individual provider requests.

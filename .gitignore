@@ -1,0 +1,14 @@
+# Rebuildable renderer output and caches
+web_2/node_modules/
+web_2/*.part.mp4
+web_2/__pycache__/
+web_2/source/__pycache__/
+
+# Complete films are distributed as GitHub Release assets because each is
+# larger than GitHub's regular Git file limit.
+final/IDSMILE.mp4
+web_2/IDSMILE.mp4
+
+# Local editor and browser-test state
+.DS_Store
+.playwright-mcp/

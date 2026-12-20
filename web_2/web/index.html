@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>IDSMILE · Secret Distance</title>
+<link rel="stylesheet" href="./style.css?v=filmstrip16">
+</head>
+<body>
+<main>
+<header><h1>IDSMILE <i>Secret Distance</i></h1><span lang="ja">とあ　 ×　 25時、ナイトコードで。</span></header>
+<section id="viewer" aria-label="Music video">
+<canvas width="1280" height="720" id="screen" aria-label="IDSMILE" tabindex="0"></canvas>
+<button id="start" disabled>Loading…</button>
+</section>
+<div class="strip">
+<button id="play" disabled>Play</button>
+<output id="time">0:00</output>
+<input type="range" id="seek" min="0" max="180.631474" step=".001" value="0" aria-label="Position">
+<span>3:00</span>
+<button id="mute">Mute</button>
+<input type="range" id="vol" min="0" max="1" step=".01" value=".85" aria-label="Volume">
+<button id="full">Full screen</button>
+</div>
+<nav aria-label="Shot review">
+<select id="shot" aria-label="Go to shot"></select>
+<button id="loop" aria-pressed="false">Loop</button>
+<button id="hide" aria-pressed="false">Hide characters</button>
+<button id="rec">Record proof</button>
+<a href="https://github.com/lmaodick1239/Astra_2/releases/latest/download/IDSMILE.mp4" download>MP4 ↓</a>
+<output id="fps">60 fps target</output>
+</nav>
+<p role="status" id="message"></p>
+<audio id="music" preload="auto" src="../assets/IDSMILE-master.flac"></audio>
+</main>
+<script src="world.js"></script>
+<script src="score.js?v=filmstrip16"></script>
+<script src="lettering.js"></script>
+<script src="film.js?v=filmstrip16"></script>
+<script src="player.js?v=filmstrip16"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+globalThis.IDWorld=["cherry","canopy","springSky","school","city","houses","crossing","forest","print"]
